@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille | Katia Da Silva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Navigation principale">
+    <span class="site-brand">Katia Da Silva</span>
+    <ul class="menu">
+      <li><a class="lien-menu" href="index.html">Accueil</a></li>
+      <li><a class="lien-menu actif" href="veille.html">Veille</a></li>
+      <li><a class="lien-menu" href="projets.html">Projets</a></li>
+      <li><a class="lien-menu" href="stage.html">Stage</a></li>
+      <li><a class="lien-menu" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <p class="surtitre">Ma veille informatique</p>
+    <h1>La sécurisation des sauvegardes d'entreprise face aux ransomwares</h1>
+    <p class="intro">Protéger les copies de secours et assurer la continuité d'activité face aux ransomwares.</p>
+
+    <section class="content-card">
+      <h2>Mon sujet</h2>
+      <p>
+        <strong>La sécurisation des sauvegardes d'entreprise face aux ransomwares</strong>
+      </p>
+      <p>
+        En administration des systèmes et réseaux, la sauvegarde est essentielle pour assurer la continuité d'activité d'une entreprise (PCA/PRA). Aujourd'hui, les ransomwares ciblent directement les serveurs de sauvegarde et les NAS pour empêcher toute restauration. Ma veille porte sur les solutions techniques permettant d'isoler et de verrouiller les copies de secours (règle 3-2-1-1-0, sauvegardes immuables, hors ligne et tests de restauration).
+      </p>
+    </section>
+
+    <section class="content-card">
+      <h2>Ce que j’observe</h2>
+      <ul>
+        <li>Les attaques récentes qui visent en priorité les serveurs de sauvegarde et les NAS connectés au réseau.</li>
+        <li>Les vulnérabilités critiques découvertes sur les logiciels de sauvegarde (comme Veeam ou Acronis) et l'importance des correctifs.</li>
+        <li>La mise en place de la règle <strong>3-2-1-1-0</strong> (3 copies, 2 supports différents, 1 copie hors site, 1 copie immuable ou déconnectée, 0 erreur lors des tests).</li>
+        <li>Le verrouillage des sauvegardes (<strong>immuabilité</strong>) et la séparation des comptes administrateurs pour empêcher leur suppression après une intrusion.</li>
+      </ul>
+    </section>
+
+    <section class="content-card">
+      <h2>Mes sources</h2>
+      <h3>Décembre 2026</h3>
+      <ul>
+        <li>
+          <strong><a href="https://wpmaintien.fr/blog/sauvegardes-wordpress-immuables-protection-ransomware/">Sauvegardes WordPress immuables : se protéger d'un ransomware</a></strong>
+          <em>(6 décembre 2026 – WP Maintien)</em>
+          <p>Guide pratique détaillant le fonctionnement des sauvegardes immuables et la règle 3-2-1-1-0 pour conserver une copie impossible à effacer en cas de compromission.</p>
+        </li>
+        <li>
+          <strong><a href="https://www.cyberattaque.org/acronis-faille-cve-2026-87887/">Acronis alerte sur une nouvelle faille de sécurité exploitée par des attaquants</a></strong>
+          <em>(5 décembre 2026 – Cyberattaque.org)</em>
+          <p>L'éditeur de sauvegarde Acronis confirme qu'une faille critique (CVE-2026-87887) est activement exploitée dans des attaques ciblées, rappelant l'urgence de maintenir les outils de backup à jour.</p>
+        </li>
+      </ul>
+      <h3>Novembre 2026</h3>
+      <ul>
+        <li>
+          <strong><a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/">Multiples vulnérabilités dans les produits Veeam (CERTFR-2026-AVI-1629)</a></strong>
+          <em>(26 novembre 2026 – CERT-FR / ANSSI)</em>
+          <p>Avis officiel de l'ANSSI alertant sur des failles de sécurité dans la solution de sauvegarde Veeam et recommandant d'appliquer rapidement les correctifs.</p>
+        </li>
+        <li>
+          <strong><a href="https://fuitesinfos.fr/article/2026-11-17-arobases">Arobases : fuite de données après l'accès à un serveur de sauvegarde</a></strong>
+          <em>(23 novembre 2026 – Fuites Infos)</em>
+          <p>Cet incident montre qu'un accès non autorisé à un serveur de sauvegarde d'agence web peut exposer les données clients de plusieurs dizaines de boutiques en ligne.</p>
+        </li>
+        <li>
+          <strong><a href="https://www.cyberattaque.org/next-one-cyberattaque-affichage-publicitaire/">Next One : les hackers chiffrent les sauvegardes et paralysent le géant français de l'affichage publicitaire</a></strong>
+          <em>(9 novembre 2026 – Cyberattaque.org)</em>
+          <p>Retour sur une attaque réelle en France où les pirates ont chiffré à la fois la production et les serveurs de sauvegarde, bloquant la restauration immédiate pendant plusieurs semaines.</p>
+        </li>
+        <li>
+          <strong><a href="https://mdp-data.com/sauvegarde-donnees-entreprise-regle-3-2-1/">Sauvegarde des données en entreprise : la règle 3-2-1</a></strong>
+          <em>(4 novembre 2026 – MDP Data)</em>
+          <p>L'article explique comment appliquer la règle 3-2-1 dans une PME selon les recommandations de l'ANSSI et de la CNIL, en insistant sur la copie hors ligne et les tests de restauration réguliers.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>2026 Katia Da Silva · <a href="mentions-legales.html">Mentions légales</a></footer>
+</body>
+</html>

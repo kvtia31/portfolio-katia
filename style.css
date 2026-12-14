@@ -1,0 +1,265 @@
+body {
+  margin: 0;
+  background: #f5f6f8;
+  color: #111;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: #405d8b;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  max-width: 1128px;
+  min-height: 64px;
+  margin: auto;
+  padding: 0 24px;
+  background: #fff;
+}
+
+.site-brand {
+  color: #5876a5;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 4px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.lien-menu {
+  display: block;
+  padding: 9px 14px;
+  color: #111;
+  text-decoration: none;
+}
+
+.lien-menu.actif {
+  background: #5876a5;
+  color: #fff;
+}
+
+.lien-menu:hover:not(.actif) {
+  background: transparent;
+  color: #111;
+}
+
+main {
+  max-width: 1128px;
+  margin: 24px auto 48px;
+  padding: 0 24px;
+}
+
+.profile-banner {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  grid-template-rows: 145px auto;
+  margin-bottom: 24px;
+}
+
+.profile-cover {
+  grid-column: 1 / -1;
+  height: 145px;
+  background: url("asset/banner-tech.png") center / cover;
+}
+
+.portrait {
+  width: 145px;
+  height: 145px;
+  margin: -54px 0 0 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 12%;
+}
+
+.profile-details {
+  padding: 18px 24px 14px 8px;
+}
+
+.profile-banner h1 {
+  margin: 2px 0 0;
+  font-size: 2rem;
+}
+
+.profile-banner p {
+  margin: 0;
+}
+
+.profile-headline {
+  margin-top: 4px !important;
+}
+
+.content-card,
+.project,
+.stage,
+.contact {
+  margin: 8px 0;
+  padding: 18px 22px;
+  border: 1px solid #e1e4e9;
+  border-left: 4px solid #5876a5;
+  background: #fff;
+}
+
+.content-card h2 {
+  margin: 0 0 10px;
+}
+
+.content-card p {
+  margin: 6px 0;
+}
+
+.content-card ul {
+  margin: 8px 0;
+  padding-left: 22px;
+}
+
+.project h2,
+.stage h2 {
+  margin-top: 0;
+}
+
+.date,
+.surtitre,
+.intro,
+figcaption {
+  color: #111;
+}
+
+.date,
+.surtitre {
+  font-weight: bold;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid #5876a5;
+  color: #405d8b;
+  text-decoration: none;
+}
+
+.contact {
+  max-width: 620px;
+}
+
+.contact p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.contact strong {
+  min-width: 110px;
+}
+
+.cv-viewer object {
+  width: 100%;
+  height: 80vh;
+  min-height: 600px;
+  border: 0;
+}
+
+figure {
+  margin: 18px 0;
+}
+
+.project-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.project-previews {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.project-preview img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+}
+
+.project-preview figcaption {
+  text-align: center;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 18px 24px;
+  background: #5876a5;
+  color: #fff;
+  text-align: center;
+}
+
+footer a {
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 10px 12px 0;
+  }
+
+  .menu {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .lien-menu {
+    padding: 9px 8px;
+    white-space: nowrap;
+  }
+
+  main {
+    margin-top: 12px;
+    padding: 0 12px 24px;
+  }
+
+  .profile-banner {
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .profile-cover {
+    height: 120px;
+  }
+
+  .portrait {
+    display: block;
+    width: 124px;
+    height: 124px;
+    margin: -56px 0 0 16px;
+  }
+
+  .profile-details {
+    padding: 12px 16px 18px;
+  }
+
+  .profile-banner h1 {
+    font-size: 1.55rem;
+  }
+
+  .content-card,
+  .project,
+  .stage,
+  .contact {
+    padding: 14px 16px;
+  }
+
+  .project-previews {
+    grid-template-columns: 1fr;
+  }
+}
