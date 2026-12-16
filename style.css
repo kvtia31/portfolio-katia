@@ -1,3 +1,4 @@
+/* Mise en page generale du site */
 body {
   margin: 0;
   background: #f5f6f8;
@@ -6,10 +7,12 @@ body {
   line-height: 1.6;
 }
 
+/* Couleur des liens */
 a {
   color: #405d8b;
 }
 
+/* Barre de navigation */
 nav {
   display: flex;
   align-items: center;
@@ -20,6 +23,7 @@ nav {
   background: #fff;
 }
 
+/* Nom affiche dans la barre de navigation */
 .site-brand {
   color: #5876a5;
   font-size: 1.1rem;
@@ -27,6 +31,7 @@ nav {
   text-decoration: none;
 }
 
+/* Liste des liens du menu */
 .menu {
   display: flex;
   gap: 4px;
@@ -35,6 +40,7 @@ nav {
   list-style: none;
 }
 
+/* Apparence des liens du menu */
 .lien-menu {
   display: block;
   padding: 9px 14px;
@@ -42,22 +48,26 @@ nav {
   text-decoration: none;
 }
 
+/* Lien de la page actuellement ouverte */
 .lien-menu.actif {
   background: #5876a5;
   color: #fff;
 }
 
+/* Effet au survol des autres liens du menu */
 .lien-menu:hover:not(.actif) {
   background: transparent;
   color: #111;
 }
 
+/* Conteneur principal des pages */
 main {
   max-width: 1128px;
   margin: 24px auto 48px;
   padding: 0 24px;
 }
 
+/* Banniere de profil de la page d'accueil */
 .profile-banner {
   display: grid;
   grid-template-columns: 210px 1fr;
@@ -65,12 +75,14 @@ main {
   margin-bottom: 24px;
 }
 
+/* Image de couverture du profil */
 .profile-cover {
   grid-column: 1 / -1;
   height: 145px;
   background: url("asset/banner-tech.png") center / cover;
 }
 
+/* Photo de profil */
 .portrait {
   width: 145px;
   height: 145px;
@@ -80,23 +92,28 @@ main {
   object-position: center 12%;
 }
 
+/* Informations presentes sous la banniere du profil */
 .profile-details {
   padding: 18px 24px 14px 8px;
 }
 
+/* Titre du profil */
 .profile-banner h1 {
   margin: 2px 0 0;
   font-size: 2rem;
 }
 
+/* Texte du profil */
 .profile-banner p {
   margin: 0;
 }
 
+/* Description professionnelle sous le titre */
 .profile-headline {
   margin-top: 4px !important;
 }
 
+/* Pavés de contenu des pages Veille, Projets, Stage et Contact */
 .content-card,
 .project,
 .stage,
@@ -108,24 +125,29 @@ main {
   background: #fff;
 }
 
+/* Titres des pavés de contenu */
 .content-card h2 {
   margin: 0 0 10px;
 }
 
+/* Paragraphes des pavés de contenu */
 .content-card p {
   margin: 6px 0;
 }
 
+/* Listes des pavés de contenu */
 .content-card ul {
   margin: 8px 0;
   padding-left: 22px;
 }
 
+/* Titres des sections Projets et Stage */
 .project h2,
 .stage h2 {
   margin-top: 0;
 }
 
+/* Informations secondaires et introductions */
 .date,
 .surtitre,
 .intro,
@@ -133,11 +155,13 @@ figcaption {
   color: #111;
 }
 
+/* Dates et surtitres importants */
 .date,
 .surtitre {
   font-weight: bold;
 }
 
+/* Boutons de liens */
 .bouton {
   display: inline-block;
   padding: 7px 14px;
@@ -146,10 +170,12 @@ figcaption {
   text-decoration: none;
 }
 
+/* Largeur du pavé de contact */
 .contact {
   max-width: 620px;
 }
 
+/* Lignes d'informations de contact */
 .contact p {
   display: flex;
   flex-wrap: wrap;
@@ -159,10 +185,12 @@ figcaption {
   border-bottom: 1px solid #eee;
 }
 
+/* Libelles des informations de contact */
 .contact strong {
   min-width: 110px;
 }
 
+/* Lecteur PDF du CV */
 .cv-viewer object {
   width: 100%;
   height: 80vh;
@@ -170,10 +198,12 @@ figcaption {
   border: 0;
 }
 
+/* Zone d'affichage de l'apercu du CV */
 .cv-preview {
   text-align: center;
 }
 
+/* Image de l'apercu du CV */
 .cv-preview img {
   display: block;
   width: min(100%, 820px);
@@ -182,31 +212,37 @@ figcaption {
   border: 1px solid #d9dde3;
 }
 
+/* Espacement des figures */
 figure {
   margin: 18px 0;
 }
 
+/* Images principales des projets */
 .project-image {
   max-width: 100%;
   height: auto;
 }
 
+/* Grille des apercus des projets */
 .project-previews {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
+/* Images des apercus de projet */
 .project-preview img {
   width: 100%;
   height: 230px;
   object-fit: contain;
 }
 
+/* Legendes des apercus de projet */
 .project-preview figcaption {
   text-align: center;
 }
 
+/* Pied de page */
 footer {
   margin-top: 30px;
   padding: 18px 24px;
@@ -215,40 +251,49 @@ footer {
   text-align: center;
 }
 
+/* Liens du pied de page */
 footer a {
   color: #fff;
 }
 
+/* Adaptation du site aux petits écrans */
 @media (max-width: 700px) {
+  /* Navigation mobile */
   nav {
     flex-wrap: wrap;
     padding: 10px 12px 0;
   }
 
+  /* Menu mobile */
   .menu {
     width: 100%;
     overflow-x: auto;
   }
 
+  /* Liens du menu mobile */
   .lien-menu {
     padding: 9px 8px;
     white-space: nowrap;
   }
 
+  /* Contenu principal mobile */
   main {
     margin-top: 12px;
     padding: 0 12px 24px;
   }
 
+  /* Banniere de profil mobile */
   .profile-banner {
     display: block;
     margin-bottom: 8px;
   }
 
+  /* Image de couverture mobile */
   .profile-cover {
     height: 120px;
   }
 
+  /* Photo de profil mobile */
   .portrait {
     display: block;
     width: 124px;
@@ -256,14 +301,17 @@ footer a {
     margin: -56px 0 0 16px;
   }
 
+  /* Informations du profil mobile */
   .profile-details {
     padding: 12px 16px 18px;
   }
 
+  /* Titre du profil mobile */
   .profile-banner h1 {
     font-size: 1.55rem;
   }
 
+  /* Pavés de contenu mobiles */
   .content-card,
   .project,
   .stage,
@@ -271,6 +319,7 @@ footer a {
     padding: 14px 16px;
   }
 
+  /* Apercus de projets mobiles */
   .project-previews {
     grid-template-columns: 1fr;
   }
